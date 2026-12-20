@@ -30,14 +30,14 @@
 
 - Dans la july 6 2016 
 <img width="674" height="196" alt="image" src="https://github.com/user-attachments/assets/ca5f0662-bfaa-4668-881a-85ce28459d39" />
-
+- 5 septembre 2016 ưikipidia
 - 24 Oct 2016 | Last one before the cutoff
-
+- Ưikipfdosaz 12 Nov 2016,
 - 3 Jul 2017 | First exact wikiepeidia in the files I scanned
 
 
-
-
+- The deeper pass brought before_roblox.csv from 256 to 292 entries. The extra ones are stranger typos such as wickipiđia, wsikipidia, wokiidia, ikipidia and wikifis,Ựikipirida ưikipieiea 
+- 
 # La repositoirer
 - Est creer dans la novembere 2025-11-20T14:05:01Z.
 
