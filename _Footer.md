@@ -10,73 +10,33 @@
 
 > certain de la evolution que existe. 
 
-<html>
-<body>
-<!--StartFragment-->
-26 Mar 2016 | Earliest match, a mangled uikipediaahq inside a long garbled search
--- | --
+
+- 26 Mar 2016 | Earliest match, a mangled uikipediaahq inside a long garbled search
 
 
-<!--EndFragment-->
-</body>
-</html>
-
-<html>
-<body>
-<!--StartFragment-->
-6 Jun 2016 | First search for just Ưikipedia
--- | --
 
 
-<!--EndFragment-->
-</body>
-</html>
-<html>
-<body>
-<!--StartFragment-->
-29–30 Jun 2016 | ƯIKIPIDIA TIẾNG VIỆT starts appearing
--- | --
 
 
-<!--EndFragment-->
-</body>
-</html>
-<html>
-<body>
-<!--StartFragment-->
-July 2016 | The peak, with 182 of the 256 entries, including your PvZ 2 searches on 6 July
--- | --
+- 6 Jun 2016 | First search for just Ưikipedia
 
+- 29–30 Jun 2016 | ƯIKIPIDIA TIẾNG VIỆT starts appearing
 
-<!--EndFragment-->
-</body>
-</html>
+- July 2016 | The peak, with 182 of the 256 entries, including your PvZ 2 searches on 6 July
+
 
 - Dans la july 4 2016
 <img width="955" height="92" alt="image" src="https://github.com/user-attachments/assets/5b1273d4-4fb7-4f8a-b832-493b6fc94b08" />
 
 - Dans la july 6 2016 
 <img width="674" height="196" alt="image" src="https://github.com/user-attachments/assets/ca5f0662-bfaa-4668-881a-85ce28459d39" />
-<html>
-<body>
-<!--StartFragment-->
-24 Oct 2016 | Last one before the cutoff
--- | --
+
+- 24 Oct 2016 | Last one before the cutoff
+
+- 3 Jul 2017 | First exact wikiepeidia in the files I scanned
 
 
-<!--EndFragment-->
-</body>
-</html>
-<html>
-<body>
-<!--StartFragment-->
-3 Jul 2017 | First exact wikiepeidia in the files I scanned
--- | --
 
-
-<!--EndFragment-->
-</body>
-</html>
 
 # La repositoirer
 - Est creer dans la novembere 2025-11-20T14:05:01Z.
